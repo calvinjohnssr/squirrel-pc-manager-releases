@@ -1,6 +1,23 @@
 <img src="assets/squirrel.svg" width="96" height="96" alt="Copper squirrel with a curled tail on midnight blue">
 
-# Squirrel PC Manager — proprietary testing preview
+# Squirrel PC Manager
+
+**Check a Windows PC before deciding what to change.** Start with a system summary, review startup activity or measure CPU use. For personal, noncommercial testing on Windows x64.
+
+**Public preview 6.2.0.0 · Free to test · Unsigned · Proprietary**
+
+## Start with a read-only check
+
+1. Review the license and verification steps below before opening the download.
+2. Run **Quick check** as a standard user. Missing results mean the check could not establish an answer.
+3. For a slow PC, repeat **CPU by process** when the PC is idle and again during the slowdown. Some processes may be invisible. A busy process alone does not establish an infection.
+4. Keep your report private. A second measurement helps you decide whether any change is warranted.
+
+## Distribution and licensing
+
+The Microsoft Store is a planned distribution channel. This GitHub preview is independently distributed under the [personal-use testing license](LICENSE.txt). It carries no Microsoft Store certification, Microsoft endorsement or Windows license. No purchase or subscription is required for this preview. Future versions and offers may differ.
+
+## Preview download
 
 [Download the Windows x64 testing ZIP](https://github.com/calvinjohnssr/squirrel-pc-manager-releases/raw/refs/heads/main/Squirrel-6.2.0.0-Testing-x64.zip) | [Personal-use license](LICENSE.txt)
 
@@ -35,3 +52,10 @@ Network health sends local router probes. HP support opens a vendor site. Driver
 Reports may include your computer name, paths, device details, process names, software, security events and permissions. Reports are written to Desktop\Squirrel-Reports or %LOCALAPPDATA%\Squirrel\Reports. Desktop folders may be synchronized by your settings. Review and redact reports before sharing. Never post private logs, keys, personal details or screenshots with identifiers in a public issue.
 
 This distribution contains no developer diagnostic logs. Source and internal audit materials are maintained privately.
+
+
+## Give feedback safely
+
+Use [public feedback](https://github.com/calvinjohnssr/squirrel-pc-manager-releases/issues) for non-sensitive suggestions. Include the app version, Windows version, check name, expected behavior and what happened. Do not post vulnerability details, logs, license keys or identifying information. For a suspected security issue, stop using the affected feature and use a private reporting channel when available.
+
+Share this [official project page](https://github.com/calvinjohnssr/squirrel-pc-manager-releases) so readers can review the license and current warnings before downloading.
