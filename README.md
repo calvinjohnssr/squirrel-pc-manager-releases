@@ -2,7 +2,15 @@
 
 # Squirrel PC Manager
 
-**Check a Windows PC before deciding what to change.** Start with a system summary, review startup activity or measure CPU use. For personal, noncommercial testing on Windows x64.
+**Why is my PC slow?** Squirrel helps you check which apps are busy, what starts when you sign in and how much room is left on your drive. Start with one question and compare results before changing anything.
+
+| What you notice | Where to start | What to look for |
+| --- | --- | --- |
+| The fan keeps running | CPU by process | Does the same app stay busy after your work finishes? |
+| Sign-in takes a long time | Startup programs | Which apps open automatically? Leave unfamiliar entries alone. |
+| Windows is running out of room | Quick check | Check free space before downloading a large update. |
+
+Helping someone at home? Compare the readings together. Keep names, file paths and reports off public forums.
 
 **Public preview 6.2.0.0 · Free to test · Unsigned · Proprietary**
 
