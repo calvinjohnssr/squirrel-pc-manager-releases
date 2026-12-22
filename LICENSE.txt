@@ -1,0 +1,21 @@
+Squirrel PC Manager 6.2.0.0 - Personal Use License
+Copyright 2026 the owner of Squirrel PC Manager (GitHub account @calvinjohnssr). All rights reserved except as granted below.
+
+This license covers the unmodified Squirrel PC Manager executable supplied with it. Read it before use. If you do not accept these terms, do not use the application.
+
+The owner retains all rights in the software, source code and development materials. This is a proprietary testing release. No ownership is transferred to testers.
+
+1. Permission
+The copyright holder grants you a worldwide, nonexclusive, royalty-free license to download, install and run this version on Windows devices you own or are authorized to maintain for your own personal, noncommercial use. You may keep reasonable backup copies for those purposes. You may share a link to the official download.
+
+2. Limits
+This license does not grant permission to sell, sublicense, redistribute, modify or bundle the software, offer paid repair services using it, or use it in a business or organization. Separate permission is required for those uses. No source code or trademark license is granted. These limits do not restrict rights that applicable law makes nonwaivable, rights under applicable third-party licenses or permissions separately granted under GitHub's terms for content hosted there.
+
+3. Operation and privacy
+This preview is unsigned. It may call Windows tools that can change system files or settings. Back up important data first and review each elevation prompt. Diagnostic reports can contain sensitive device and user information. Keep them private. Microsoft Windows and other third-party products are governed by their own terms.
+
+4. Warranty and liability
+To the extent permitted by applicable law, this preview is supplied as is, without express or implied warranties, including merchantability, fitness for a particular purpose and noninfringement. To the extent permitted by law, the copyright holder is not liable for indirect, special, incidental or consequential damages arising from use of the software. Nothing here limits liability or consumer rights that cannot lawfully be excluded.
+
+5. Scope and duration
+This license applies to this version only and grants no entitlement to support or future releases. If you breach these terms, your permission to use this software ends. You may stop using it at any time.
