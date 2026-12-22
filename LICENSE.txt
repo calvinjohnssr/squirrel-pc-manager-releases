@@ -1,4 +1,4 @@
-Squirrel PC Manager 6.2.0.0 - Personal Use License
+Squirrel PC Manager 6.2.0.0 — Personal Use License
 Copyright 2026 the owner of Squirrel PC Manager (GitHub account @calvinjohnssr). All rights reserved except as granted below.
 
 This license covers the unmodified Squirrel PC Manager executable supplied with it. Read it before use. If you do not accept these terms, do not use the application.
@@ -19,3 +19,4 @@ To the extent permitted by applicable law, this preview is supplied as is, witho
 
 5. Scope and duration
 This license applies to this version only and grants no entitlement to support or future releases. If you breach these terms, your permission to use this software ends. You may stop using it at any time.
+
