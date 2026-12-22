@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Squirrel PC Manager | Understand a slow Windows PC</title>
+<meta name="description" content="Learn how to compare Windows CPU readings, understand incomplete checks and keep reports private with Squirrel PC Manager. Free personal testing preview.">
+<style>
+*{box-sizing:border-box}body{margin:0;font:1.08rem/1.6 system-ui,sans-serif;background:#fcf8ef;color:#132f34}main,header,footer{max-width:66rem;margin:auto;padding:1.3rem 5%}header,nav,.row{display:flex;align-items:center;flex-wrap:wrap;gap:1rem}header{justify-content:space-between}svg{width:3rem;height:auto;border-radius:.9rem}a{color:#006252;text-underline-offset:.24em}a:focus-visible,summary:focus-visible{outline:4px solid #d76312;outline-offset:4px}h1,h2{line-height:1.1;letter-spacing:-.04em}h1{font-size:clamp(2.65rem,7vw,5.3rem);max-width:17ch;margin:.25em 0}h2{font-size:2rem}p{max-width:62ch}small{color:#80401e;font-weight:bold}.cta{background:#114843;color:white;padding:.85em 1.1em;border-radius:.7rem;text-decoration:none;font-weight:bold;display:inline-block}section{margin:3rem 0}.example{background:#102e35;color:white;border-radius:1.25rem;padding:clamp(1.1rem,4vw,2.3rem)}.example small{color:#fac395}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:1rem}.grid div{border-top:1px solid #8aa4a1;padding-top:1rem}.grid b{display:block;font-size:2rem;color:#ffbf87}details{border-top:1px solid #a2b6ae;padding:1rem 0}summary{cursor:pointer;font-weight:bold}footer{border-top:1px solid #a2b6ae;font-size:.95rem}a{overflow-wrap:anywhere}
+</style></head><body>
+<header><div class="row"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="256" height="256" role="img" aria-label="Copper squirrel with a curled tail on midnight blue">
+  <path fill="#102638" d="M24 2 H76 Q98 2 98 24 V76 Q98 98 76 98 H24 Q2 98 2 76 V24 Q2 2 24 2Z"/>
+  <path fill="#F47A31" d="M55 84 C27 89 10 72 10 47 C10 23 26 11 43 14 C60 17 62 38 49 45 C40 50 30 44 31 35 C27 49 41 53 43 64 Q54 67 55 84Z"/>
+  <path fill="#FFB54C" d="M13 60 C4 30 24 9 43 14 C52 16 56 22 56 30 C48 13 14 20 13 60Z"/>
+  <path fill="#FFB54C" d="M31 35 C35 23 50 27 48 36 C46 42 39 41 38 37 C41 40 45 35 41 33 Q36 31 31 35Z"/>
+  <path fill="#102638" d="M29 84 C28 69 45 59 53 48 L56 44 L67 48 L61 85Z"/>
+  <path fill="#FF9C38" d="M37 84 C33 66 49 61 56 51 C61 44 58 40 61 34 Q60 20 67 14 L73 28 Q80 29 84 37 L91 41 Q88 51 75 51 Q71 56 74 59 L83 57 Q88 57 87 63 L74 69 L67 80 Q80 77 81 85 H38Z"/>
+  <path fill="#FFF0CE" d="M90 42 Q86 51 75 51 Q71 56 74 59 L83 57 Q88 57 87 63 L74 69 L68 79 Q70 66 62 61 Q62 44 78 45Z"/>
+  <path fill="#D75424" d="M65 30 Q64 25 67 21 L70 29Z"/>
+  <path fill="#102638" d="M73 37 A3 3 0 1 1 79 37 A3 3 0 1 1 73 37Z M86 39 L92 41 L89 45 Q85 44 86 39Z"/>
+  <path fill="#E35D23" d="M37 84 C35 71 43 63 52 63 C62 63 66 73 60 80 Q68 79 71 85 H38Z"/>
+  <path fill="#FFAF42" d="M37 84 C35 71 43 63 52 63 C58 63 61 66 62 70 C55 62 42 70 47 84Z"/>
+  <path fill="#102638" d="M72 60 L81 59 Q76 60 74 63Z"/>
+  <path fill="#FFFFFF" d="M74 36 A1 1 0 1 1 76 36 A1 1 0 1 1 74 36Z"/>
+</svg>
+<strong>Squirrel PC Manager</strong></div><nav aria-label="Page"><a href="#sample">Example</a><a href="#faq">Questions</a></nav></header>
+<main>
+<small>Windows x64 · Free personal testing preview</small>
+<h1>Find out what Windows needs before you change it.</h1>
+<p>Is one app keeping your processor busy? Start with a quick check, compare what happens when the PC is idle and decide whether to take action.</p>
+<p><strong>Version 6.2 is unsigned and under review.</strong> Read the license and verification instructions first. If Windows blocks the app, stop and leave protections enabled.</p>
+<a class="cta" href="https://github.com/calvinjohnssr/squirrel-pc-manager-releases#readme">Review the preview on GitHub</a>
+<section class="example" id="sample"><small>Illustration only · Invented readings · This page does not scan your PC</small>
+<h2>What two CPU readings can tell you</h2>
+<div class="grid"><div>Example app during export<b>42%</b>Working on a video</div><div>Same app after export<b>2%</b>Work finished</div></div>
+<p>The load dropped after the task ended. Those readings alone give you no reason to uninstall the app. If it stays high while idle, repeat the measurement and check Task Manager before making changes.</p></section>
+<section><h2>Three ways to read a result</h2><div class="grid"><div><strong>Nothing unusual found</strong><p>Keep your existing settings. A single check covers only what it measured.</p></div><div><strong>Information missing</strong><p>A protected process may be invisible. Treat missing data as unknown, never as proof that the PC is clean.</p></div><div><strong>Windows reports damage</strong><p>Back up first. Check which tool reported the finding. The public preview has no built-in rollback.</p></div></div></section>
+<section id="faq"><h2>Before you try it</h2>
+<details open><summary>What do I need?</summary><p>Windows x64, .NET Framework 4.8 and Windows PowerShell 5.1. Start as a normal user. Read the description before approving an administrator prompt. Some hardware references apply to one HP model only.</p></details>
+<details><summary>Where do reports go?</summary><p>Reports can contain device details, paths and software names. Check the Squirrel-Reports folder on your Desktop or Squirrel under Local AppData. Desktop sync may copy them elsewhere. Never post raw reports publicly.</p></details>
+<details><summary>Does this replace antivirus?</summary><p>No. Keep Windows security protections on. High CPU and failed updates alone do not establish infection.</p></details>
+<details><summary>Is it available in the Microsoft Store?</summary><p>Store distribution is planned. This GitHub preview has no Microsoft Store certification or endorsement. No Windows license is included.</p></details>
+<details><summary>What does it cost?</summary><p>Personal, noncommercial testing of this version is free under the <a href="https://github.com/calvinjohnssr/squirrel-pc-manager-releases/blob/main/LICENSE.txt">proprietary license</a>. No card or subscription is required. There is no paid offer on this page.</p></details>
+</section></main>
+<footer>© 2026 Squirrel PC Manager · All rights reserved. <a href="https://github.com/calvinjohnssr/squirrel-pc-manager-releases/issues">Non-sensitive feedback</a>. Do not post private information.</footer>
+</body></html>
