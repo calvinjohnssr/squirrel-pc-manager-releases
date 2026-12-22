@@ -1,12 +1,18 @@
+<img src="assets/squirrel.svg" width="96" height="96" alt="Copper squirrel with a curled tail on midnight blue">
+
 # Squirrel PC Manager — proprietary testing preview
 
 [Download the Windows x64 testing ZIP](https://github.com/calvinjohnssr/squirrel-pc-manager-releases/raw/refs/heads/main/Squirrel-6.2.0.0-Testing-x64.zip) | [Personal-use license](LICENSE.txt)
 
 ZIP SHA-256 13D30485C9E7F1470B9A64B4D227D0D967FBBAD53E882B6DA6A8B4F59FFCB4F4
 
-# Squirrel PC Manager 6.2.0.0
+## About version 6.2.0.0
 
 A Windows x64 desktop utility for inspecting a PC and launching selected Windows maintenance tools. This is an unsigned preview awaiting independent review. No claim of malware detection, repair success or compatibility with every PC is made.
+
+## Why a squirrel?
+
+My nickname is **Squirrel**. That’s where the app got its name and why I chose a squirrel for its icon. The copper squirrel you see here is a preview. The original 6.2 download still has its previous icon.
 
 ## Before running
 
