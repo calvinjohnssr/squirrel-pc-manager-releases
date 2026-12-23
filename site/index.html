@@ -46,6 +46,25 @@
 <details><summary>Does this replace antivirus?</summary><p>No. Keep Windows security protections on. High CPU and failed updates alone do not establish infection.</p></details>
 <details><summary>Is it available in the Microsoft Store?</summary><p>Store distribution is planned. This GitHub preview has no Microsoft Store certification or endorsement. No Windows license is included.</p></details>
 <details><summary>What does it cost?</summary><p>Personal, noncommercial testing of this version is free under the <a href="https://github.com/calvinjohnssr/squirrel-pc-manager-releases/blob/main/LICENSE.txt">proprietary license</a>. No card or subscription is required. There is no paid offer on this page.</p></details>
-</section></main>
+</section>
+<section>
+<h2>Coming next — in development and testing</h2>
+<p>The next release is built and in testing. It is not available to download yet, and no release date is promised — features ship when their acceptance tests pass on real hardware.</p>
+<ul>
+<li><strong>Free 30-day Pro trial.</strong> Pro features switch on for 30 days from first run, then the app steps back to the Free edition. It never locks you out of the app.</li>
+<li><strong>Registry integrity spot-check.</strong> Compares a short list of known tampering targets — logon settings, debugger hijacks, proxy values — against their expected state and reports differences. It changes nothing.</li>
+<li><strong>File and DLL integrity spot-check.</strong> Verifies the signatures of core Windows files and reviews loaded modules and common DLL planting spots.</li>
+<li><strong>Bot and persistence review.</strong> A read-only look at outbound connections, DNS, proxy settings, the hosts file, and everything set to start automatically. It reports; it never blocks, kills, or resets anything.</li>
+<li><strong>One-tap diagnostics sharing.</strong> Optionally share a redacted health summary to help improve the app. You see the exact report before anything is sent. Saving the report to a file works first; sending activates when the relay service is approved.</li>
+</ul>
+<p><strong>Status:</strong> built and staged. Compilation and acceptance testing run on a Windows machine and have not run yet, so nothing above is described as tested or finished.</p>
+</section>
+<section>
+<h2>Research and development</h2>
+<p><strong>Why there is no rootkit hunter in this app.</strong> We studied it thoroughly. Windows Defender already works below the operating system, where a rootkit hides, and every standalone rootkit tool from the major vendors has been retired. A scanner running inside Windows is exactly what a rootkit is built to fool. The honest version of that feature is Defender's own offline scan, which runs outside Windows.</p>
+<p><strong>Next in the research pipeline: browser extension and hijack review.</strong> A read-only review of browser extensions — where each one came from, what it can access, and whether your search engine, homepage, or new-tab page has been quietly changed. The specification is complete; testing has not run yet.</p>
+<p>Research findings are only published here once they have been verified. Untested work is always labelled untested.</p>
+</section>
+</main>
 <footer>© 2026 Squirrel PC Manager · All rights reserved. <a href="https://github.com/calvinjohnssr/squirrel-pc-manager-releases/issues">Non-sensitive feedback</a>. Do not post private information.</footer>
 </body></html>
